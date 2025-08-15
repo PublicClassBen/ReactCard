@@ -1,0 +1,16 @@
+.CardButton {
+    background-color: rgb(125, 119, 119);
+    width: 9rem;
+    height: 3rem;
+    font-weight: bold;
+    color: whitesmoke;
+    border-radius: .3rem;
+    font-size:medium;
+    user-select: none;
+}
+
+.CardButton[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}

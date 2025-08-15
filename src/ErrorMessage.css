@@ -1,0 +1,23 @@
+.ErrorMessage {
+    background-color: #ff4d5a;
+    text-align: center;
+    width: 19rem;
+    margin: 1rem auto;
+    border-radius: .5rem;
+    border: 2px solid #7a606a;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ErrorMessage-Title{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+.ErrorMessage-Message{
+    font-size: 1rem;
+    font-weight: bold;
+}
